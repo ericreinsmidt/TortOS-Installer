@@ -8,7 +8,7 @@ keep their own licenses. Each app shows its window through the system's own web
 view, which the installer doesn't carry: WebKit on macOS, Microsoft Edge
 WebView2 on Windows, WebKitGTK on Linux.
 
-The fonts in `ui/fonts` are **Josefin Sans** (regular, and thin italic for the
+The fonts in `ui/fonts` are **Josefin Sans** (regular, and semibold italic for the
 wordmark), by Santiago Orozco, under the SIL Open Font License 1.1
 (`ui/fonts/OFL.txt`).
 

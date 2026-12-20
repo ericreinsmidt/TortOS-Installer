@@ -67,7 +67,7 @@ Linux packages in Docker (OrbStack works).
 `tools/release.sh --publish` then tags the commit and makes the GitHub
 release from those files.
 
-The fonts in `ui/fonts` are Josefin Sans (regular, and thin italic for the wordmark), under
+The fonts in `ui/fonts` are Josefin Sans (regular, and semibold italic for the wordmark), under
 the SIL Open Font License (`ui/fonts/OFL.txt`).
 
 TortOS Installer is free software under the GNU General Public License, version 3
